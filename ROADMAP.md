@@ -143,6 +143,7 @@
 - [x] 為 HRCalc 新增 demo 連結（https://hrcalc-25a05.web.app）
 - [x] 新增 SkillTracker 專案（Claude Code Skill 使用追蹤與分析平台，開發者工具分類，v1.4.1）
 - [x] 更新 SmartGantt 版本 v2.46.0 → v2.51.0
+- [x] 新增 8 個專案（2026-12-11）：MiuDeck、MiuOps、生命回音 LifeEcho、FamilyTree、MemoryBox、AmuLedger、ChatRewind、PawVoyage（共 31 個）
 - [x] v2.0：搜尋功能（全寬搜尋框 + 即時過濾 + 清除按鈕）
 - [x] v2.0：專案詳情頁（HashRouter + 滑入動畫 + 404 處理）
 - [x] v2.0：深色/淺色主題切換（右上角 toggle + localStorage + 系統偏好）
